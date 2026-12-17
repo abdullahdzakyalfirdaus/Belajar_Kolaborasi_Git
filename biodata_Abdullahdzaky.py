@@ -4,7 +4,7 @@ print("Program Biodata Sederhana Dengan Python")
 print("=======================================")
 
 nama = "Abdullah Dzaky"
-hobi = "lari 100km"
+hobi = "Futsal"
 alamat = "Gunungpati"
 kota = "Kota Semarang"
 
