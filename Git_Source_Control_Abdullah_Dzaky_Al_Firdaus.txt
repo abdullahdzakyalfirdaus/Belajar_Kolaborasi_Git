@@ -2,5 +2,3 @@
 Catatan tambahan 1 - Abdullah Dzaky Al Firdaus
 
 Catatan tambahan 2 - Abdullah Dzaky Al Firdaus
-
-Baris yang akan di-revert
