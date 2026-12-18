@@ -1,0 +1,3 @@
+﻿*.log
+temp.txt
+__pycache__/

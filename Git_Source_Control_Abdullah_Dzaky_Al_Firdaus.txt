@@ -1,6 +1,4 @@
+﻿Belajar Git Source Control
 
-Catatan tambahan 1 - Abdullah Dzaky Al Firdaus
-
-Catatan tambahan 2 - Abdullah Dzaky Al Firdaus
-
-Catatan khusus cherry-pick - Abdullah Dzaky Al Firdaus
+Nama Lengkap Kamu : Abdullah Dzaky Al Firdaus
+Saya senang belajar Git Source Control di Gamelab Indonesia
