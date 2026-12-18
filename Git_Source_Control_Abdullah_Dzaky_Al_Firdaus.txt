@@ -4,3 +4,5 @@ Nama Lengkap Kamu : Abdullah Dzaky Al Firdaus
 Saya senang belajar Git Source Control di Gamelab Indonesia
 Baris uji reset
 Baris konflik dari fitur-dzaky
+Baris konflik dari latihan-rebase
+
